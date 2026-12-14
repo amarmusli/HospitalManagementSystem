@@ -65,3 +65,6 @@ This project demonstrates how different data structures and algorithms can be us
 
 - Princeton Algorithms: https://algs4.cs.princeton.edu/
 - Java Documentation: https://docs.oracle.com/en/java/
+## GitHub Repository
+
+https://github.com/amarmusli/HospitalManagementSystem
