@@ -37,3 +37,31 @@ Student ID: 1008426
 ## Test 8 - End of Shift Report
 - Input: Register and treat patients, then request a report.
 - Expected: Patient statistics are displayed.
+
+
+## Actual Test Results
+
+| Test | Actual Result | Status |
+|---|---|---|
+| Patient Registration | Patient registered successfully | PASSED |
+| Priority Queue | Treatment order: 1, 3, 5 | PASSED |
+| Duplicate Patient ID | Patient already exists | PASSED |
+| Invalid Urgency | Invalid patient information | PASSED |
+| Empty Queue | No waiting patients | PASSED |
+| Patient Search | Existing and missing IDs handled correctly | PASSED |
+| Performance Comparison | 100, 500 and 1000 patients tested | PASSED |
+| End of Shift Report | 3 registered, 3 treated, 0 waiting | PASSED |
+
+## Performance Results
+
+| Patients | FIFO (ns) | Priority Queue (ns) |
+|---|---:|---:|
+| 100 | 72300 | 388400 |
+| 500 | 271700 | 907500 |
+| 1000 | 556700 | 562200 |
+
+## Conclusion
+
+All 8 manual test cases passed successfully.
+No errors were observed during these tests.
+The Priority Queue reduced waiting times for critical patients.
