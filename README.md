@@ -1,4 +1,4 @@
-# Hospital Patient Priority Management System
+# Hospital hospital.Patient Priority Management System
 
 ## Project Information
 
@@ -38,14 +38,19 @@ The main objective is to compare FIFO Queue and Priority Queue and understand ho
 | Insertion Sort | Sort patient reports |
 | Comparator | Compare urgency and arrival time |
 
+
 ## How to Run
 
 1. Clone or download the repository.
 2. Open the project in IntelliJ IDEA.
 3. Configure the Java SDK.
 4. Make sure `lib/algs4.jar` is connected to the project.
-5. Open and run `Main.java`.
-6. Select an option from the console menu.
+5. Open `src/hospital/Main.java`.
+6. Run the `hospital.Main` class.
+7. Select an option from the console menu.
+
+Detailed test cases and results are available in [TestCases.md](tests/TestCases.md).
+
 
 ## Testing
 

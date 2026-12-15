@@ -1,3 +1,5 @@
+package hospital;
+
 import java.util.Scanner;
 
 public class Main {
@@ -29,10 +31,10 @@ public class Main {
                 switch (choice) {
 
                     case 1:
-                        System.out.print("Patient ID: ");
+                        System.out.print("hospital.Patient ID: ");
                         int id = Integer.parseInt(scanner.nextLine());
 
-                        System.out.print("Patient name: ");
+                        System.out.print("hospital.Patient name: ");
                         String name = scanner.nextLine();
 
                         System.out.print("Urgency (1-5): ");
@@ -50,7 +52,7 @@ public class Main {
                         break;
 
                     case 3:
-                        System.out.print("Patient ID: ");
+                        System.out.print("hospital.Patient ID: ");
                         hospital.searchPatient(
                                 Integer.parseInt(scanner.nextLine()));
                         break;

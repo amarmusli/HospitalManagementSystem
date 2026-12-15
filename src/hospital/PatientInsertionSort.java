@@ -1,3 +1,5 @@
+package hospital;
+
 public class PatientInsertionSort {
 
     public static void sort(Patient[] patients) {

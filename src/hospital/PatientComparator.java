@@ -1,3 +1,5 @@
+package hospital;
+
 import java.util.Comparator;
 
 public class PatientComparator implements Comparator<Patient> {

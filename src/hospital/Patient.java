@@ -1,3 +1,5 @@
+package hospital;
+
 public class Patient {
 
     private int id;

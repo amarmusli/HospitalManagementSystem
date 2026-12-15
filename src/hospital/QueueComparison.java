@@ -1,3 +1,5 @@
+package hospital;
+
 public class QueueComparison {
 
     public static void compare(int count) {

@@ -1,3 +1,5 @@
+package hospital;
+
 import java.util.Random;
 
 public class PatientGenerator {
@@ -10,7 +12,7 @@ public class PatientGenerator {
         for (int i = 0; i < count; i++) {
 
             int id = i + 1;
-            String name = "Patient " + id;
+            String name = "hospital.Patient " + id;
             int urgency = random.nextInt(5) + 1;
             long arrivalTime = i * 60000L;
 

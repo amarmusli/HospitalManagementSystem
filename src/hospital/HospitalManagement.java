@@ -1,3 +1,5 @@
+package hospital;
+
 import edu.princeton.cs.algs4.Queue;
 
 public class HospitalManagement {
@@ -23,14 +25,14 @@ public class HospitalManagement {
         }
 
         if (registry.contains(patient.getId())) {
-            System.out.println("Patient already exists.");
+            System.out.println("hospital.Patient already exists.");
             return;
         }
 
         registry.addPatient(patient);
         priorityQueue.addPatient(patient);
 
-        System.out.println("Patient registered.");
+        System.out.println("hospital.Patient registered.");
     }
 
     public void treatPatient() {
@@ -63,7 +65,7 @@ public class HospitalManagement {
         Patient patient = registry.findPatient(id);
 
         if (patient == null) {
-            System.out.println("Patient not found.");
+            System.out.println("hospital.Patient not found.");
         } else {
             System.out.println(patient);
         }

@@ -1,3 +1,5 @@
+package hospital;
+
 import edu.princeton.cs.algs4.SeparateChainingHashST;
 
 public class PatientRegistry {
